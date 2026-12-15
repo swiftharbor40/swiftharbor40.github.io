@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文区二_中文区二社区服务_中文区二资讯指南</title>
+<meta name="description" content="中文区二品牌官网，提供社区服务、资讯指南与活动信息，帮助居民便捷了解中文区二生活配套与最新动态。">
+<meta name="keywords" content="中文区二,社区服务,资讯指南,活动信息,生活配套">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-dark:#134a51;
+  --accent:#e08a3c;
+  --ink:#1c2a2e;
+  --muted:#5b6d72;
+  --line:#d9e3e5;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(19,74,81,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem}
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-dark);text-decoration:none;display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--ink);font-weight:500;position:relative;padding:.2rem 0}
+nav a::after{content:"";position:absolute;left:0;bottom:-.2rem;width:0;height:2px;background:var(--accent);transition:width .25s}
+nav a:hover::after,nav a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand-dark);
+}
+.hero{
+  background:linear-gradient(135deg,#1f6f78 0%,#134a51 60%,#0d3438 100%);
+  color:#eaf5f6;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,138,60,.35),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.28;margin:0 0 1rem}
+.hero p{font-size:1.05rem;color:#cfe4e6;max-width:36rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.25rem .9rem;font-size:.85rem;margin-bottom:1rem;letter-spacing:.06em}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:600;text-decoration:none;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);background:#c9762b}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#eaf5f6}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.28);aspect-ratio:4/3;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:#fff}
+.stat small{color:#bcd8da;font-size:.82rem}
+
+section{padding:3.6rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.1rem 0 .6rem;color:var(--brand-dark)}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 2px 8px rgba(19,74,81,.04);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0 0 .9rem;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.76rem;background:#e7f1f2;color:var(--brand-dark);border-radius:999px;padding:.14rem .62rem;margin-bottom:.5rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;cursor:pointer;
+  color:var(--muted);font-size:.85rem;display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdf0e2;border-color:var(--accent);color:#b96a22;font-weight:600}
+.save-btn{border:none;background:none;cursor:pointer;font-size:.85rem;color:var(--muted)}
+.save-btn.saved{color:var(--accent);font-weight:600}
+
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.62rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;background:#fff;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.88rem;
+  cursor:pointer;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-tip{color:var(--muted);font-size:.95rem;padding:1rem 0;display:none}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-dark);margin:.1rem 0 .8rem}
+.split p{color:var(--muted)}
+.tick-list{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.55rem}
+.tick-list li{padding-left:1.7rem;position:relative;color:var(--ink)}
+.tick-list li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--accent);opacity:.85;
+}
+
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;transition:.25s;
+}
+.news-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.news-date{text-align:center;background:#e7f1f2;border-radius:10px;padding:.5rem .7rem;min-width:64px}
+.news-date b{display:block;font-size:1.2rem;color:var(--brand-dark);line-height:1.1}
+.news-date small{font-size:.72rem;color:var(--muted)}
+.news-item h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-dark)}
+.news-item p{margin:0;color:var(--muted);font-size:.92rem}
+.news-more{border:none;background:none;color:var(--brand);cursor:pointer;font-size:.88rem;font-weight:600}
+.news-detail{grid-column:1/-1;display:none;border-top:1px dashed var(--line);margin-top:.5rem;padding-top:.8rem;color:var(--muted);font-size:.95rem}
+.news-detail.open{display:block}
+
+.faq-list{display:grid;gap:.8rem;max-width:52rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.15rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand)}
+details summary{cursor:pointer;font-weight:600;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:700}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);margin:.7rem 0 0}
+
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eaf5f6;border-radius:var(--radius);padding:2.4rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.3vw,1.8rem)}
+.cta-band p{margin:0;color:#cbe1e3;max-width:38rem}
+
+footer{background:#0e2c30;color:#b9d3d5;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#eaf5f6;font-size:1rem;margin:0 0 .8rem}
+footer a{color:#b9d3d5;text-decoration:none;font-size:.94rem}
+footer a:hover{color:var(--accent)}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+.toolbar{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.6rem;z-index:40}
+.toolbar button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  cursor:pointer;font-size:1rem;box-shadow:var(--shadow);transition:.2s;
+}
+.toolbar button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:var(--brand-dark);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.9rem}
+  .hero{padding:2.8rem 0 2.6rem}
+  .stats{grid-template-columns:1fr}
+  .grid-3,.grid-2,.split,.cta-band{grid-template-columns:1fr}
+  .news-item{grid-template-columns:auto 1fr}
+  .news-more{grid-column:2;justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .cta-band{padding:1.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>中文区二</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">社区服务</a></li>
+        <li><a href="#guides">资讯指南</a></li>
+        <li><a href="#events">活动日历</a></li>
+        <li><a href="#life">生活配套</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">中文区二 · 官方门户</span>
+          <h1>中文区二社区服务与资讯指南</h1>
+          <p>围绕中文区二居民的日常生活，整合物业服务、公共资讯、社区活动与生活配套信息，让每一次查询都快速、清晰、可信。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#service">查看服务清单</a>
+            <a class="btn btn-ghost" href="#guides">浏览资讯指南</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>128+</b><small>年度社区活动场次</small></div>
+            <div class="stat"><b>24h</b><small>线上服务响应</small></div>
+            <div class="stat"><b>96%</b><small>居民满意度调研</small></div>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="中文区二社区服务中心接待窗口，居民正在咨询生活配套信息" loading="eager" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Service</span>
+        <h2>中文区二核心社区服务</h2>
+        <p>中文区二的服务体系按“咨询—受理—反馈—回访”四步推进，居民可在同一入口完成物业报修、政策咨询、活动报名与意见提交。</p>
+      </div>
+      <div class="grid-3" id="serviceGrid">
+        <article class="card" data-cat="物业">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=700&q=70" alt="中文区二物业报修人员在楼道检查照明设备" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">物业服务</span>
+            <h3>物业报修与巡检</h3>
+            <p>覆盖电梯、照明、供水与公共区域的日常巡检，报修工单平均两小时内派单，维修进度可在线追踪。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like>♥ <span class="num">18</span></button>
+              <button class="save-btn" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="咨询">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="中文区二服务站工作人员为居民解答政策咨询问题" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">政策咨询</span>
+            <h3>居住政策咨询台</h3>
+            <p>面向中文区二租户与业主，提供居住登记、水电过户、邻里纠纷调解等常见事项的办理路径说明与材料清单。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like>♥ <span class="num">24</span></button>
+              <button class="save-btn" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="活动">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="中文区二社区活动中心内居民参与手工体验课程" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">社区活动</span>
+            <h3>活动报名与场地预约</h3>
+            <p>绘本共读、老年手机课堂、手工体验课与露天电影，均可提前一周在中文区二线上入口预约名额。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like>♥ <span class="num">31</span></button>
+              <button class="save-btn" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Guides</span>
+        <h2>中文区二资讯指南与实用攻略</h2>
+        <p>以下内容按主题分类整理，可使用搜索框或标签筛选，快速定位与中文区二生活相关的办事指南与社区资讯。</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索中文区二资讯，例如：停车、垃圾分类、入学" aria-label="搜索资讯">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="办事" type="button">办事指南</button>
+        <button class="chip" data-filter="生活" type="button">生活服务</button>
+        <button class="chip" data-filter="出行" type="button">交通出行</button>
+        <button class="chip" data-filter="亲子" type="button">亲子教育</button>
+      </div>
+      <div class="grid-3" id="articleGrid">
+        <article class="card" data-tag="办事">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="中文区二居民在办事大厅填写居住登记表格" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">办事指南</span>
+            <h3>居住登记线上办理流程</h3>
+            <p>中文区二新入住居民可在七个工作日内完成线上登记，材料包括身份证明与租赁合同，审核结果通过短信通知。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like>♥ <span class="num">12</span></button>
+              <button class="save-btn" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="生活">
+          <img src="https://images.unsplash.com/photo-1621451537084-482c73073a0f?auto=format&fit=crop&w=700&q=70" alt="中文区二生活垃圾分类投放点整齐排列的分类桶" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">生活服务</span>
+            <h3>垃圾分类投放时间表</h3>
+            <p>中文区二共设置六处定时投放点，早间七点至九点、晚间六点至八点开放，厨余垃圾需沥干后投放。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like>♥ <span class="num">9</span></button>
+              <button class="save-btn" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="出行">
+          <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=700&q=70" alt="中文区二地下车库入口与停车引导标识" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">交通出行</span>
+            <h3>停车位申请与临停规则</h3>
+            <p>业主可申请固定车位，访客车辆享受两小时免费临停，超时按小时计费，建议提前在中文区二入口登记车牌。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like>♥ <span class="num">15</span></button>
+              <button class="save-btn" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="亲子">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="中文区二社区图书角内家长与孩子共同阅读" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">亲子教育</span>
+            <h3>社区图书角借阅说明</h3>
+            <p>图书角每周二至周日开放，单次可借三本，借期十四天。中文区二亲子家庭还可预约周末绘本共读活动。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like>♥ <span class="num">21</span></button>
+              <button class="save-btn" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="出行">
+          <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=700&q=70" alt="中文区二周边公交车站牌与候车居民" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">交通出行</span>
+            <h3>公共汽车换乘小贴士</h3>
+            <p>中文区二东门与南门各有一处公交站点，高峰时段建议错峰出行，换乘步行距离均在三百米以内。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like>♥ <span class="num">7</span></button>
+              <button class="save-btn" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="生活">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=700&q=70" alt="中文区二社区诊所内医生为居民测量血压" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">生活服务</span>
+            <h3>社区健康义诊安排</h3>
+            <p>每月第二个周六，中文区二服务中心提供基础体检与用药咨询，现场登记无需预约，建议携带既往病历。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like>♥ <span class="num">28</span></button>
+              <button class="save-btn" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的中文区二资讯，请更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Events</span>
+        <h2>中文区二近期活动与社区动态</h2>
+        <p>活动信息由中文区二服务中心统一发布，报名以场地容量为准。点击“展开详情”可查看更多参与说明。</p>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item">
+          <div class="news-date"><b>05</b><small>12月</small></div>
+          <div>
+            <h3>中文区二冬季安全巡检启动</h3>
+            <p>巡检范围覆盖电梯、消防通道与电动车充电区域，居民可提前报备需要使用的小区公共设施。</p>
+          </div>
+          <button class="news-more" type="button" data-toggle>展开详情</button>
+          <div class="news-detail">巡检期间，中文区二各楼栋将分批进行消防设施压力测试，测试时段预计持续两小时。居民如发现异常声响或设备提示，可通过服务热线反馈。服务中心将在每日傍晚更新巡检进度表。</div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>12</b><small>12月</small></div>
+          <div>
+            <h3>亲子手作市集招募摊位</h3>
+            <p>活动面向中文区二家庭开放，鼓励以旧物改造和手工艺为主题，提供展示与交换的社区空间。</p>
+          </div>
+          <button class="news-more" type="button" data-toggle>展开详情</button>
+          <div class="news-detail">市集时间为周六上午九点至下午四点，地点在中文区二文化广场。每个家庭可申请一个展位，需自备桌椅与遮阳设施。现场设置儿童休息区与饮水点，报名截止时间为活动前三天。</div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>20</b><small>12月</small></div>
+          <div>
+            <h3>智能门禁系统升级说明</h3>
+            <p>升级后支持刷卡与人脸识别双通道，老门禁卡需在服务中心重新录入，入户信息验证同步完成。</p>
+          </div>
+          <button class="news-more" type="button" data-toggle>展开详情</button>
+          <div class="news-detail">升级工作按楼栋顺序推进，每栋预计用时半天。施工期间请居民优先使用临时通道，进出时配合物业人员登记。中文区二服务中心提供全天候的人工协助，老年人可预约上门录入服务。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="life" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=900&q=70" alt="中文区二周边街区的生活配套商业与步行道景观" loading="lazy" width="900" height="619">
+        </figure>
+        <div>
+          <span class="eyebrow">Life</span>
+          <h2>中文区二生活配套一览</h2>
+          <p>中文区二围绕十五分钟生活圈布局便民设施，步行范围内可到达菜市场、社区卫生服务站、图书室与儿童游乐场，形成较为完整的生活支持网络。</p>
+          <p>在服务体验上，中文区二持续优化信息透明度：设施开放时间、维修公告与活动名额均在统一入口发布，减少居民来回奔波与重复询问的成本。</p>
+          <ul class="tick-list">
+            <li>便民服务中心：周一至周日 8:30—20:00 开放</li>
+            <li>社区食堂：工作日提供午晚两餐，支持线上预订</li>
+            <li>健身步道：全长约八百米，夜间照明至二十三点</li>
+            <li>快递驿站：支持全天自助取件与包裹寄存</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>中文区二常见问题解答</h2>
+        <p>以下问题来自中文区二服务热线的居民来电与线上留言，点击标题即可展开查看完整答复。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>中文区二新入住需要办理哪些手续？</summary>
+          <p>新入住居民需完成居住登记与门禁信息录入两项手续。居住登记可在线上提交身份证明与租赁合同，门禁录入需本人携带证件到中文区二服务中心办理，全程约十分钟。</p>
+        </details>
+        <details>
+          <summary>物业服务费包含哪些项目？</summary>
+          <p>中文区二的物业服务费覆盖公共区域保洁、绿化养护、电梯与消防设施维保、安保值守等项目。室内专属设备维修按公示标准另行计费，具体价目可在服务窗口查询。</p>
+        </details>
+        <details>
+          <summary>社区活动名额如何预约和取消？</summary>
+          <p>活动名额在中文区二线上入口提前一周开放预约。如临时无法参加，建议在活动开始前一天取消，以便将名额释放给其他居民，多次无故缺席将影响后续报名优先级。</p>
+        </details>
+        <details>
+          <summary>发现公共设施损坏该向谁反映？</summary>
+          <p>可通过服务热线或线上报修入口提交，需说明具体位置与故障现象。中文区二服务中心将在两小时内派单，紧急情况（如电梯困人）请直接拨打应急电话。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>加入中文区二社区议事群</h2>
+          <p>每季度一次的中文区二居民议事会欢迎报名参与，议题涉及公共空间改造、设施开放时间与活动安排，你的意见会成为下一阶段服务优化的重要依据。</p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="#top">返回页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>中文区二</h3>
+        <p>中文区二品牌官方网站，提供社区服务、资讯指南与活动信息等公开内容，服务时间 8:30—20:00。</p>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#service">社区服务清单</a></li>
+          <li><a href="#guides">资讯指南</a></li>
+          <li><a href="#events">活动日历</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>服务热线：400-000-2026</li>
+          <li>服务地址：中文区二便民服务中心一楼</li>
+          <li>反馈邮箱：service@zhongwenqu2.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中文区二 版权所有</span>
+      <span>中文区二社区服务 · 资讯指南 · 生活配套</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toolbar">
+  <button type="button" id="copyBtn" title="复制本页链接" aria-label="复制本页链接">⧉</button>
+  <button type="button" id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"中文区二",
+      "url":"https://zhongwenqu2.example/",
+      "description":"中文区二品牌官方网站，提供社区服务、资讯指南与活动信息。",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"400-000-2026",
+        "contactType":"customer service",
+        "availableLanguage":"zh-CN"
+      }
+    },
+    {
+      "@type":"WebSite",
+      "name":"中文区二",
+      "url":"https://zhongwenqu2.example/",
+      "inLanguage":"zh-CN",
+      "description":"中文区二社区服务与资讯指南，涵盖办事指南、生活服务、交通出行与亲子教育。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      num.textContent=parseInt(num.textContent,10)+(liked?1:-1);
+    });
+  });
+
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已添加到中文区二收藏夹':'已取消收藏');
+    });
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#articleGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.dataset.tag;
+      var text=card.textContent.toLowerCase();
+      var matchTag=activeFilter==='all'||tag===activeFilter;
+      var matchKw=kw===''||text.indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('[data-toggle]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var detail=btn.closest('.news-item').querySelector('.news-detail');
+      var open=detail.classList.toggle('open');
+      btn.textContent=open?'收起详情':'展开详情';
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('已复制中文区二页面链接');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('topBtn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
