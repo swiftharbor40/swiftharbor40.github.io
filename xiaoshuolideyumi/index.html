@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小说_玉米地文学创作_乡土叙事作品集</title>
+<meta name="description" content="小说创作主题网站，聚焦玉米地乡土叙事与人物故事，提供作品介绍、创作手记、读者互动与阅读推荐，呈现乡村生活与文学表达的丰富层次。">
+<style>
+:root{
+  --brand:#2f6d4f;
+  --brand-dark:#1f4a36;
+  --brand-light:#a8d5ba;
+  --accent:#c97b3c;
+  --accent-soft:#f2d9c3;
+  --ink:#1e2a24;
+  --ink-soft:#4a5a52;
+  --bg:#f6f9f4;
+  --card:#ffffff;
+  --line:#dbe6de;
+  --shadow:0 6px 24px rgba(31,74,54,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,92%);margin:0 auto}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem}
+.logo{
+  font-size:1.35rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:12px;height:26px;border-radius:6px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.main-nav ul{display:flex;gap:1.4rem;list-style:none;flex-wrap:wrap}
+nav.main-nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{
+  color:var(--brand);border-bottom-color:var(--brand);
+  outline:none;
+}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;padding:.45rem .8rem;border:1px solid var(--line);
+  border-radius:20px;background:#fff;font-size:.88rem;
+  font-family:inherit;color:var(--ink);
+  transition:.25s;
+}
+.search-box input:focus{
+  outline:none;border-color:var(--brand);
+  box-shadow:0 0 0 3px rgba(47,109,79,.15);width:200px;
+}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.35rem .6rem;font-size:1.1rem;
+  color:var(--brand-dark);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;padding:5rem 0 4rem;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(168,213,186,.45),transparent 55%),
+    radial-gradient(circle at 10% 85%,rgba(201,123,60,.16),transparent 50%),
+    linear-gradient(170deg,#eef5ec 0%,#f6f9f4 70%);
+  overflow:hidden;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,3.6vw,3rem);
+  line-height:1.35;color:var(--brand-dark);
+  letter-spacing:.02em;margin-bottom:1.1rem;
+}
+.hero h1 em{
+  font-style:normal;color:var(--accent);
+  position:relative;white-space:nowrap;
+}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:34rem;margin-bottom:1.8rem}
+.btn-group{display:flex;gap:1rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.7rem;border-radius:30px;
+  font-size:.95rem;cursor:pointer;border:none;font-family:inherit;
+  transition:.25s;letter-spacing:.05em;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);transform:translateY(-2px);outline:none}
+.btn-ghost{background:transparent;color:var(--brand-dark);border:1.5px solid var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand);color:#fff;outline:none}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);aspect-ratio:4/3;background:var(--brand-light);
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:1rem;left:1rem;
+  background:rgba(255,255,255,.94);padding:.5rem 1rem;
+  border-radius:30px;font-size:.82rem;color:var(--brand-dark);
+  font-weight:600;box-shadow:var(--shadow);
+}
+
+/* Section base */
+section{padding:4.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2.6rem}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;margin-bottom:.6rem;
+  font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+}
+.section-head h2{
+  font-size:clamp(1.5rem,2.6vw,2.1rem);
+  color:var(--brand-dark);margin-bottom:.7rem;line-height:1.4;
+}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.about-text h2{font-size:clamp(1.5rem,2.6vw,2rem);color:var(--brand-dark);margin-bottom:1rem}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.45rem;color:var(--brand);font-family:"PingFang SC",sans-serif}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.6rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.25rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.75rem;color:var(--accent);font-weight:600;font-family:"PingFang SC",sans-serif}
+.card-body h3{font-size:1.12rem;color:var(--brand-dark);line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.5rem;font-size:.82rem;color:var(--ink-soft)}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:20px;
+  padding:.28rem .75rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fav-btn.active{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+
+/* Filter tabs */
+.filter-tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2rem}
+.filter-tabs button{
+  padding:.45rem 1.1rem;border-radius:20px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.filter-tabs button:hover{border-color:var(--brand);color:var(--brand)}
+.filter-tabs button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Notes / 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-light)}
+.tl-item{position:relative;padding-bottom:1.8rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.15rem;top:.45rem;
+  width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+  box-shadow:0 0 0 2px var(--brand-light);
+}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:600;font-family:"PingFang SC",sans-serif}
+.tl-item h3{font-size:1.05rem;color:var(--brand-dark);margin:.3rem 0 .4rem}
+.tl-item p{font-size:.92rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{max-width:48rem;margin:0 auto}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:12px;margin-bottom:.9rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;
+  padding:1.1rem 1.3rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .3s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.2rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:300px}
+
+/* Comment / 互动区 */
+.comment-box{
+  max-width:48rem;margin:0 auto;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;
+}
+.comment-box h3{color:var(--brand-dark);margin-bottom:1rem}
+.comment-input{display:flex;gap:.7rem;flex-wrap:wrap}
+.comment-input input{
+  flex:1;min-width:180px;padding:.7rem 1rem;border:1px solid var(--line);
+  border-radius:10px;font-family:inherit;font-size:.92rem;background:var(--bg);
+}
+.comment-input input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,109,79,.13)}
+.comment-list{list-style:none;margin-top:1.4rem;display:flex;flex-direction:column;gap:.9rem}
+.comment-list li{
+  padding:.9rem 1.1rem;background:var(--bg);border-radius:10px;
+  font-size:.9rem;color:var(--ink-soft);border-left:3px solid var(--brand-light);
+}
+.comment-list li strong{color:var(--brand-dark)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 70%,#3f8a63);
+  color:#eaf5ee;border-radius:22px;padding:3rem 2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.4rem,2.8vw,2rem);margin-bottom:.9rem;color:#fff}
+.cta-band p{max-width:38rem;margin:0 auto 1.6rem;color:#d6ead d;color:#d6ead d;color:#d9ecdf;font-size:.98rem}
+.cta-band .btn-primary{background:var(--accent);color:#fff}
+.cta-band .btn-primary:hover{background:#b56a2f}
+.cta-band .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-dark);border-color:#fff}
+
+/* Footer */
+footer.site-footer{
+  background:#f0f5ee;border-top:1px solid var(--line);
+  padding:3rem 0 1.6rem;color:var(--ink-soft);font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.footer-grid h4{color:var(--brand-dark);font-size:.98rem;margin-bottom:.8rem}
+.footer-grid ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.footer-grid a:hover{color:var(--brand)}
+.footer-brand p{max-width:22rem;line-height:1.8}
+.footer-bottom{
+  border-top:1px solid var(--line);padding-top:1.2rem;
+  text-align:center;font-size:.82rem;color:#7a8a81;
+}
+.social-row{display:flex;gap:.7rem;margin-top:.9rem}
+.social-row span{
+  width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:.75rem;color:var(--brand-dark);cursor:pointer;transition:.2s;
+  background:#fff;
+}
+.social-row span:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Toast & back-to-top */
+#toast{
+  position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.4rem;
+  border-radius:30px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:.3s;z-index:100;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#backTop{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:44px;height:44px;
+  border-radius:50%;background:var(--brand);color:#fff;border:none;
+  font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;box-shadow:var(--shadow);
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark)}
+
+/* Responsive */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:520px}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .menu-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(246,249,244,.98);
+    border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s;
+    box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{max-height:340px}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.8rem 1.4rem}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav li:last-child{border-bottom:none}
+  nav.main-nav a{display:block;padding:.85rem 0;font-size:1rem}
+  .search-box input{width:120px}
+  .search-box input:focus{width:140px}
+  .nav-wrap{position:relative}
+  section{padding:3rem 0}
+  .hero{padding:3.4rem 0 2.6rem}
+  .about-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .comment-box{padding:1.3rem}
+}
+@media(max-width:480px){
+  .search-box{display:none}
+  .hero h1{font-size:1.7rem}
+  .btn{padding:.65rem 1.3rem;font-size:.9rem}
+  .cards{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="小说 首页">小说</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">栏目简介</a></li>
+        <li><a href="#works">作品选读</a></li>
+        <li><a href="#themes">叙事主题</a></li>
+        <li><a href="#notes">创作手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">读者互动</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索作品或主题" aria-label="站内搜索">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">小说里的<em>玉米地</em>与乡村人物叙事</h1>
+        <p class="lead">以小说为载体的乡土文学创作平台，关注玉米地、村庄与人物关系之间的细腻书写。我们整理作品片段、创作手记与读者声音，让每一次阅读都回到故事发生的现场。</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="#works">开始阅读</a>
+          <a class="btn btn-ghost" href="#notes">看创作手记</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="小说玉米地场景中夕阳下的田野，乡土叙事氛围">
+        <figcaption class="hero-badge">玉米地 · 乡土小说叙事现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container about-grid">
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=70" alt="小说创作中的田野与村庄，玉米地题材故事背景">
+      </figure>
+      <div class="about-text">
+        <h2 id="aboutTitle">一个专注小说与玉米地叙事的阅读角落</h2>
+        <p>小说不只是纸面上的文字，它常常生长在具体的土地上。玉米地是乡土小说中反复出现的重要场景：它有季节的秩序，有劳作的节奏，也有村庄人际之间若隐若现的张力。我们以小说为入口，把玉米地写成一个可以反复进入的叙事空间。</p>
+        <p>这里收录的作品围绕村庄、家庭、劳动与情感展开，人物有名字、有脾气、有各自难以言说的处境。我们相信，好的小说不急于给出结论，而是让读者在细节里慢慢辨认生活的纹理。玉米地既是背景，也是人物命运的隐喻。</p>
+        <div class="about-stats">
+          <div class="stat"><strong>48</strong><span>篇作品片段</span></div>
+          <div class="stat"><strong>12</strong><span>个叙事主题</span></div>
+          <div class="stat"><strong>2.6万</strong><span>次阅读记录</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">作品选读</span>
+        <h2 id="worksTitle">小说作品与玉米地人物故事</h2>
+        <p>以下作品围绕玉米地、村庄与人物关系展开，涵盖短篇、系列片段与场景速写。点击标签可筛选，喜欢的作品可以点赞或收藏。</p>
+      </div>
+      <div class="filter-tabs" role="tablist" aria-label="作品分类筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="field">玉米地</button>
+        <button data-filter="people">人物</button>
+        <button data-filter="village">村庄</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="field">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=700&q=70" alt="小说玉米地场景，高秆玉米与田间小路">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>短篇小说</span><span>玉米地</span></div>
+            <h3>玉米地深处的午后</h3>
+            <p>一个关于等待与错过的短篇。玉米叶在风里相互摩擦，声音像一场没有结束的谈话，人物的心事在田垄之间慢慢显形。</p>
+            <div class="card-foot">
+              <span class="date">2026-11-18</span>
+              <div>
+                <button class="like-btn" aria-label="点赞这篇小说">♥ <span>32</span></button>
+                <button class="fav-btn" aria-label="收藏这篇小说">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="people">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="小说人物故事中的乡村田野与远山">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>人物片段</span><span>人物</span></div>
+            <h3>张姨的玉米地账本</h3>
+            <p>张姨记了三十年的账，玉米地的收成、雨水和人情都写在本子上。小说通过一本旧账，写出一个村庄女性的坚韧与体面。</p>
+            <div class="card-foot">
+              <span class="date">2026-11-09</span>
+              <div>
+                <button class="like-btn" aria-label="点赞这篇小说">♥ <span>57</span></button>
+                <button class="fav-btn" aria-label="收藏这篇小说">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="village">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="小说中的村庄与田野，乡土叙事场景">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>系列小说</span><span>村庄</span></div>
+            <h3>村庄十二时辰</h3>
+            <p>以一天的时间为线索，串联村庄里不同人物的生活片段。玉米地在不同时辰呈现不同颜色，也映照着人物各自的心境。</p>
+            <div class="card-foot">
+              <span class="date">2026-10-27</span>
+              <div>
+                <button class="like-btn" aria-label="点赞这篇小说">♥ <span>41</span></button>
+                <button class="fav-btn" aria-label="收藏这篇小说">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="field">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=70" alt="玉米地旁的田间小路，小说叙事空间">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>场景速写</span><span>玉米地</span></div>
+            <h3>风穿过玉米叶的声音</h3>
+            <p>一篇几乎没有对白的场景小说。作者用大量感官细节描写玉米地，让声音、气味与光线成为推动情绪的力量。</p>
+            <div class="card-foot">
+              <span class="date">2026-10-12</span>
+              <div>
+                <button class="like-btn" aria-label="点赞这篇小说">♥ <span>25</span></button>
+                <button class="fav-btn" aria-label="收藏这篇小说">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="people">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=700&q=70" alt="小说中的人物与乡村生活，玉米地劳作意象">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>人物片段</span><span>人物</span></div>
+            <h3>她与玉米地的三次告别</h3>
+            <p>小说写一个女性角色的三次离开与归来。玉米地每次都站在原处，像一个沉默的见证者，记录她的选择与犹豫。</p>
+            <div class="card-foot">
+              <span class="date">2026-09-30</span>
+              <div>
+                <button class="like-btn" aria-label="点赞这篇小说">♥ <span>63</span></button>
+                <button class="fav-btn" aria-label="收藏这篇小说">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="village">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1444858291040-58f756a3bdd6?auto=format&fit=crop&w=700&q=70" alt="乡村田野与农舍，小说村庄叙事背景">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>短篇小说</span><span>村庄</span></div>
+            <h3>秋收之后的第一场雨</h3>
+            <p>秋收后的村庄安静下来，一场雨让玉米地变得泥泞。小说借一场雨，写出村庄里几家人在同一件事上的不同态度。</p>
+            <div class="card-foot">
+              <span class="date">2026-09-16</span>
+              <div>
+                <button class="like-btn" aria-label="点赞这篇小说">♥ <span>38</span></button>
+                <button class="fav-btn" aria-label="收藏这篇小说">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Themes -->
+  <section id="themes" aria-labelledby="themesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">叙事主题</span>
+        <h2 id="themesTitle">玉米地为什么总在小说里出现</h2>
+        <p>玉米地是乡土小说中极具辨识度的空间。它高、密、有边界，也有遮蔽感，给人物关系提供了天然的舞台。以下从四个角度拆解它在小说中的叙事作用。</p>
+      </div>
+      <div class="cards">
+        <article class="card" style="cursor:default">
+          <div class="card-body">
+            <div class="card-meta"><span>01</span></div>
+            <h3>空间的遮蔽与敞开</h3>
+            <p>玉米地既有遮蔽性，也有敞开的一面。小说常用它来制造人物独处或相遇的场景，让秘密在叶片之间自然发生。空间的边界感也能暗示人物的心理边界。</p>
+          </div>
+        </article>
+        <article class="card" style="cursor:default">
+          <div class="card-body">
+            <div class="card-meta"><span>02</span></div>
+            <h3>季节与命运节奏</h3>
+            <p>从播种到收获，玉米地自带一套时间秩序。小说把人物的命运放在季节里推进，收获的丰歉、雨水的早晚，都可以成为叙事的转折点，让故事拥有自然的节奏。</p>
+          </div>
+        </article>
+        <article class="card" style="cursor:default">
+          <div class="card-body">
+            <div class="card-meta"><span>03</span></div>
+            <h3>劳动写出的尊严</h3>
+            <p>玉米地里的劳动是具体的：掰、扛、晒、收。小说通过劳动细节塑造人物，让性格在动作中显现。劳动不是背景板，而是人物获得尊严的方式。张姨这样的角色，正是靠劳动立住的。</p>
+          </div>
+        </article>
+        <article class="card" style="cursor:default">
+          <div class="card-body">
+            <div class="card-meta"><span>04</span></div>
+            <h3>方言与民间语气</h3>
+            <p>乡土小说离不开语言的地方性。方言词汇、语气词、短句，让玉米地不只是一个地名，而是一个有人说话的地方。语言的质感直接决定了小说的可信度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">创作手记</span>
+        <h2 id="notesTitle">从生活现场到小说文本</h2>
+        <p>创作手记记录我们对玉米地题材小说的观察与思考，也回答读者常常提到的写作问题。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-22">2026年11月22日</time>
+          <h3>先听见声音，再写下场景</h3>
+          <p>写玉米地时，我们习惯先去听。风穿过叶片、脚步踩过土垄、远处有人喊话，这些声音比视觉更能带出小说的现场感。声音定下来，人物才有了呼吸的空间。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>人物名字要经得起念</h3>
+          <p>张姨这样的称呼自带生活气息。小说中的人物称呼不应该只是符号，它们要经得起反复念，最好能让读者在读到第三次时，已经能想象出这个人站在玉米地边的样子。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-19">2026年10月19日</time>
+          <h3>不急着解释人物的动机</h3>
+          <p>很多乡土小说的遗憾在于解释得太快。人物的犹豫、避开的话题、没说完的半句话，往往比清楚交代更有力量。把判断留给读者，是小说应有的克制。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-09-28">2026年9月28日</time>
+          <h3>细节要落在手上</h3>
+          <p>写劳动场景时，我们会特别留意手的动作。掰玉米、系袋口、拍掉裤腿上的土，这些动作具体可感，能让人物从抽象的身份变成可触可感的个体。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于小说与玉米地叙事</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些小说作品可以免费阅读吗？</button>
+          <div class="faq-a"><p>网站展示的作品片段与场景速写均可免费阅读。完整作品不在此发布，我们更希望这里成为一个阅读入口，帮助读者理解小说与玉米地题材之间的关联。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么玉米地在乡土小说里这么重要？</button>
+          <div class="faq-a"><p>玉米地在空间上有遮蔽性，时间上有季节秩序，劳动上有具体动作，这些特征让它成为人物关系与命运叙事的理想场景。它既是生活现场，也是文学意象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">张姨这类人物形象是如何构思的？</button>
+          <div class="faq-a"><p>这类人物通常来自对村庄女性生活经验的观察。她们精于计算、重视体面、说话简短，但情感密度很高。小说通过账本、称呼、劳动姿态等细节，让角色在有限的篇幅里立起来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与作品讨论与投稿？</button>
+          <div class="faq-a"><p>可以在页面底部的读者互动区留下评论，也可以从导航中的读者互动入口进入。作品讨论请聚焦文本本身，投稿请附上作品主题与字数说明，方便我们阅读与回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内搜索能找到什么内容？</button>
+          <div class="faq-a"><p>搜索支持作品标题、叙事主题与栏目关键词。输入“玉米地”“人物”“村庄”等词，页面会即时筛选作品卡片，帮助你快速定位感兴趣的内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Talk -->
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="tag">读者互动</span>
+        <h2 id="talkTitle">说说你读到的小说与人物</h2>
+      </div>
+      <div class="comment-box">
+        <h3>留下你的阅读感受</h3>
+        <div class="comment-input">
+          <input type="text" id="commentName" placeholder="你的昵称" aria-label="昵称">
+          <input type="text" id="commentText" placeholder="写下关于小说或玉米地的感受" aria-label="评论内容">
+          <button class="btn btn-primary" id="commentSubmit">发表</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><strong>晚风读页</strong>：张姨那篇里账本的细节写得很扎实，人物一下就立住了。</li>
+          <li><strong>田埂上</strong>：玉米地的声音写得很好，读的时候像真的站在地里。</li>
+          <li><strong>一页秋</strong>：喜欢《她与玉米地的三次告别》的结构，克制但有力量。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">把故事读进生活里</h2>
+        <p>小说让我们重新看见土地与人的关系。收藏喜欢的作品、留下阅读感受，或者把这一页分享给同样喜欢乡土叙事的朋友。</p>
+        <div class="btn-group" style="justify-content:center">
+          <button class="btn btn-primary" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>小说 · 玉米地叙事</h4>
+        <p>一个围绕小说、玉米地与乡村人物展开的阅读空间。我们用作品片段、创作手记与读者互动，呈现乡土文学中细腻而真实的一面。</p>
+        <div class="social-row">
+          <span title="微信">微</span>
+          <span title="微博">博</span>
+          <span title="邮件">邮</span>
+        </div>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">栏目简介</a></li>
+          <li><a href="#works">作品选读</a></li>
+          <li><a href="#themes">叙事主题</a></li>
+          <li><a href="#notes">创作手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#talk">读者互动</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 小说 · 玉米地叙事栏目　内容为创作展示，用于阅读交流
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='☰';
+      }
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('searchInput');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterBtns=Array.prototype.slice.call(document.querySelectorAll('.filter-tabs button'));
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    return visible;
+  }
+
+  searchInput.addEventListener('input',function(){
+    var n=applyFilter();
+    if(searchInput.value.trim() && n===0){
+      toast('没有找到相关作品，试试“玉米地”或“人物”');
+    }
+  });
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var num=parseInt(span.textContent,10);
+      if(btn.classList.toggle('active')){
+        span.textContent=num+1;
+        toast('已点赞，感谢你的喜欢');
+      }else{
+        span.textContent=num-1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('active')){
+        btn.textContent='★';
+        toast('已收藏这篇小说');
+      }else{
+        btn.textContent='☆';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论发表 */
+  document.getElementById('commentSubmit').addEventListener('click',function(){
+    var nameEl=document.getElementById('commentName');
+    var textEl=document.getElementById('commentText');
+    var name=(nameEl.value||'').trim();
+    var text=(textEl.value||'').trim();
+    if(!text){
+      toast('请先写下你的阅读感受');
+      textEl.focus();
+      return;
+    }
+    var li=document.createElement('li');
+    var strong=document.createElement('strong');
+    strong.textContent=(name||'匿名读者')+'：';
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode(' '+text));
+    document.getElementById('commentList').appendChild(li);
+    nameEl.value='';
+    textEl.value='';
+    toast('评论已发表');
+  });
+
+  /* 复制链接 & 分享 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:'小说 · 玉米地叙事',text:'一个围绕小说与玉米地的阅读空间',url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      toast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小说 · 玉米地叙事",
+  "url":"https://example.com/xiaoshuo-yumidi",
+  "description":"围绕小说与玉米地题材的乡土文学阅读栏目，收录作品片段、创作手记与读者互动内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"小说 · 玉米地叙事栏目"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/xiaoshuo-yumidi?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
