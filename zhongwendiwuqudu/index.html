@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文第五区_中文第五区官网_中文第五区文化平台</title>
+<meta name="description" content="中文第五区官方网站，聚焦中文第五区的文化资讯、生活指南、专题解读与社区活动，提供中文第五区实用信息与深度内容。">
+<meta name="keywords" content="中文第五区,中文第五区官网,中文第五区文化平台">
+<meta name="author" content="中文第五区">
+<link rel="canonical" href="https://www.zhongwendiwuqu.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="中文第五区_中文第五区官网_中文第五区文化平台">
+<meta property="og:description" content="中文第五区官方网站，聚焦中文第五区的文化资讯、生活指南、专题解读与社区活动。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "中文第五区",
+  "url": "https://www.zhongwendiwuqu.example/",
+  "description": "中文第五区官方网站，提供中文第五区文化资讯、生活指南与专题解读。",
+  "sameAs": ["https://www.zhongwendiwuqu.example/about"],
+  "foundingDate": "2018-05-20",
+  "areaServed": "中国",
+  "knowsAbout": ["中文第五区", "中文文化", "社区活动", "生活指南"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中文第五区",
+  "url": "https://www.zhongwendiwuqu.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhongwendiwuqu.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#154c49;
+  --brand-light:#e6f2f1;
+  --accent:#e07a4f;
+  --accent-soft:#fbe8de;
+  --ink:#1d2b2b;
+  --ink-soft:#4a5a5a;
+  --line:#d5e2e1;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(21,76,73,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:.8rem;top:.8rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#2f9d95);
+  color:#fff;display:grid;place-items:center;font-size:.92rem;font-weight:800;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-list{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-list a{display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--ink-soft)}
+.nav-list a:hover,.nav-list a.active{background:var(--brand-light);color:var(--brand-dark)}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.6rem 1.15rem;border-radius:999px;font-weight:700;font-size:.93rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-1px);box-shadow:0 8px 18px rgba(21,76,73,.25)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:3.5rem 0 3rem;background:linear-gradient(160deg,#e9f5f4 0%,#f7fbfa 55%,#fdf3ee 100%)}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -45% 55%;height:120%;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(31,111,107,.16),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:var(--accent-soft);color:#a3451f;font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px}
+h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:.9rem 0 .7rem;letter-spacing:.01em}
+.hero-lead{color:var(--ink-soft);font-size:1.02rem;max-width:34em;margin:0 0 1.2rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.6rem}
+.search-box{display:flex;gap:.5rem;margin-top:1.5rem;max-width:30rem}
+.search-box input{
+  flex:1;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#8fa3a1}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;max-width:36rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.16em}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.35rem 0 .5rem;letter-spacing:.01em}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6d3}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.chip{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);padding:.2rem .6rem;border-radius:999px;align-self:flex-start}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-soft)}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--ink-soft);margin:-.6rem 0 1rem}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.no-result.show{display:block}
+
+/* topics */
+.topic-list{display:grid;gap:1rem}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;transition:border-color .2s ease,box-shadow .2s ease;
+}
+.topic:hover{border-color:#b9d6d3;box-shadow:var(--shadow)}
+.topic .num{font-size:1.4rem;font-weight:800;color:var(--brand);opacity:.55;min-width:2.2rem}
+.topic h3{margin:0 0 .25rem;font-size:1.02rem}
+.topic p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .85rem;
+  font-size:.85rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a3451f}
+.like-btn.pop{animation:pop .28s ease}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.14)}100%{transform:scale(1)}}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover}
+.split h2{margin-top:.2rem}
+.split p{color:var(--ink-soft)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.check-list li{padding-left:1.7rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.72rem;font-weight:800;display:grid;place-items:center;
+}
+
+/* numbers */
+.metrics{background:linear-gradient(135deg,var(--brand-dark),#1f6f6b);color:#eaf6f5;border-radius:24px;padding:2.4rem 1.6rem}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.metric b{display:block;font-size:clamp(1.5rem,3.2vw,2.1rem);color:#fff;line-height:1.2}
+.metric span{font-size:.86rem;opacity:.85}
+
+/* faq */
+.faq list-style? .faq{display:grid;gap:.75rem;max-width:52rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.faq details[open]{border-color:#b9d6d3;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;font-weight:700;font-size:1rem;padding:.85rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);font-weight:700;transition:transform .2s ease}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* community */
+.community{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.comment-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.comment-item .who{font-weight:700;font-size:.92rem;display:flex;justify-content:space-between;gap:.5rem}
+.comment-item .who span{font-weight:500;color:var(--ink-soft);font-size:.8rem}
+.comment-item p{margin:.45rem 0 0;color:var(--ink-soft);font-size:.92rem}
+.hidden{display:none!important}
+
+/* modal + toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,35,34,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:30rem;width:100%;padding:1.5rem 1.5rem 1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  animation:rise .22s ease;
+}
+@keyframes rise{from{transform:translateY(12px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal h3{margin:0 0 .5rem}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:.3rem 0 .9rem}
+.modal-close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand-dark);border-radius:50%;width:2rem;height:2rem;
+  font-size:1.1rem;line-height:1;cursor:pointer;
+}
+.modal-close:hover{background:var(--accent-soft);color:#a3451f}
+.form-row{display:grid;gap:.6rem}
+.form-row label{font-size:.85rem;font-weight:700;color:var(--ink-soft)}
+.form-row input,.form-row select,.form-row textarea{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;background:#fff;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;
+  padding:.72rem 1.15rem;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:120;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-2px)}
+
+/* footer */
+.site-footer{background:#123634;color:#c9dedc;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#a9c4c2}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.site-footer a{color:#bfd8d6;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb0ae}
+.share-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.share-row button{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#dceceb;border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;cursor:pointer;transition:background .18s ease;
+}
+.share-row button:hover{background:rgba(255,255,255,.22);color:#fff}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .metrics-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .community{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem .9rem .9rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .6rem;border-radius:8px}
+  .header-actions .btn-ghost{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .topic{grid-template-columns:1fr;gap:.7rem}
+  .topic .num{font-size:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .search-box{flex-wrap:wrap}
+  .search-box .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="中文第五区 首页">
+      <span class="logo-mark" aria-hidden="true">五</span>
+      <span>中文第五区</span>
+    </a>
+    <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="navList">菜单 ▾</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#insight" class="active">区域观察</a></li>
+        <li><a href="#library">内容精选</a></li>
+        <li><a href="#life">生活指南</a></li>
+        <li><a href="#topics">热门议题</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">社区声音</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" type="button" id="openSubmit">投稿入口</button>
+      <a class="btn btn-primary" href="#library">浏览内容</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中文第五区 · 常驻更新</span>
+        <h1>中文第五区：读懂一处的日常、脉络与温度</h1>
+        <p class="hero-lead">中文第五区是一处仍在生长的中文文化聚集地。这里既有街巷间的真实烟火，也有对语言、阅读与公共生活的持续记录。我们以长期观察者的姿态，把中文第五区的变化写成可检索、可回访的条目，让每一次到访都能快速找到需要的答案。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入内容精选</a>
+          <a class="btn btn-ghost" href="#insight">先看区域观察</a>
+        </div>
+        <form class="search-box" role="search" id="heroSearchForm" autocomplete="off">
+          <label for="heroSearch" class="hidden">搜索中文第五区内容</label>
+          <input id="heroSearch" type="search" placeholder="搜索中文第五区的内容，如：阅读、市集、漫步">
+          <button class="btn btn-primary" type="submit">搜索</button>
+        </form>
+        <p class="filter-note" id="searchHint" aria-live="polite">输入关键词后可跳转到内容精选并自动筛选。</p>
+        <div class="hero-stats">
+          <div class="stat"><b>186</b><span>持续更新的专题条目</span></div>
+          <div class="stat"><b>42</b><span>可回访的生活路线</span></div>
+          <div class="stat"><b>9</b><span>在运营的社区小组</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?auto=format&fit=crop&w=1200&q=70" alt="中文第五区街巷中的阅读角与中文招牌，行人缓步经过" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">区域观察</span>
+        <h2>中文第五区正在发生的四件小事</h2>
+        <p>我们关注中文第五区里那些不起眼却持续发酵的变化：一间书店的延长营业、一条巷子的重新照明、一场关于方言的夜谈，以及一次由居民发起的周末市集。它们共同构成了此地的真实节奏。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=70" alt="中文第五区旧书店的书架与暖色台灯，桌前有人翻阅中文书籍" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="chip">阅读空间</span>
+            <h3>旧书店把关灯时间推迟了一小时</h3>
+            <p>入冬后，中文第五区内三家独立书店默契地把晚间营业延长至十点。店主说，延长的一个小时并不指望成交，而是给下班后想安静翻几页中文书的人留一盏灯。读者在留言墙上写下的理由，比销量统计更有说服力。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=70" alt="中文第五区巷弄夜晚的暖色路灯与居民往来身影" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="chip">街巷改造</span>
+            <h3>一条巷子的照明改造与行人回流</h3>
+            <p>中文第五区西侧的窄巷完成了照明与地面翻新，夜间照度提高后，沿街小店的二次营业明显增加。街坊提到，灯光变亮之后，推婴儿车的家长和夜间散步者都愿意绕道而行，巷子重新成为通行与驻足的公共空间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=70" alt="中文第五区社区活动室内，居民围坐讨论中文资料与地图" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="chip">社区共学</span>
+            <h3>关于地名与读音的夜谈小组</h3>
+            <p>每周四晚，中文第五区的一间小活动室会亮起灯。参与者带着各自的方言记忆而来，讨论地名读音的流变与书面表达的取舍。这类看似细碎的讨论，正在为中文第五区的本地叙述积累一份珍贵的一手材料。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">内容精选</span>
+        <h2>按主题检索中文第五区的内容</h2>
+        <p>以下条目均围绕中文第五区的日常展开。选择标签可快速收窄范围，搜索框支持标题与摘要的即时过滤，结果为空时会给出提示，方便你调整关键词。</p>
+      </div>
+      <div class="filters" role="group" aria-label="内容标签筛选">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" type="button" data-filter="阅读" aria-pressed="false">阅读</button>
+        <button class="filter-btn" type="button" data-filter="漫步" aria-pressed="false">漫步</button>
+        <button class="filter-btn" type="button" data-filter="市集" aria-pressed="false">市集</button>
+        <button class="filter-btn" type="button" data-filter="饮食" aria-pressed="false">饮食</button>
+        <button class="filter-btn" type="button" data-filter="声音" aria-pressed="false">声音</button>
+        <button class="filter-btn" type="button" data-filter="亲子" aria-pressed="false">亲子</button>
+      </div>
+      <div class="search-box" style="margin:0 0 1.4rem;max-width:26rem">
+        <label for="libSearch" class="hidden">在内容精选里搜索</label>
+        <input id="libSearch" type="search" placeholder="搜索内容标题或摘要">
+        <button class="btn btn-ghost" type="button" id="libReset">清空</button>
+      </div>
+      <p class="filter-note" id="libCount" aria-live="polite"></p>
+      <div class="grid-3" id="libGrid">
+        <article class="card" data-tags="阅读 漫步">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="中文第五区公共阅读室内的长桌与成排中文书架" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="chip">阅读</span>
+            <h3>中文第五区四个可以久坐的阅读角落</h3>
+            <p>从临街玻璃窗到二楼夹层，中文第五区的阅读空间各有脾气。我们实测了插座密度、自然光时长与背景噪音，给出一份可执行的久坐建议。</p>
+            <div class="card-foot">
+              <span>12 分钟阅读</span>
+              <button class="like-btn" type="button" data-likes="128">♡ <span class="num-like">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="漫步">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="中文第五区清晨街道的树影与慢行路人" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="chip">漫步</span>
+            <h3>一条四十分钟的中文第五区晨间路线</h3>
+            <p>避开主干道，沿水系与旧墙行走。路线包含两个早餐点、一段梧桐步道与一处可以看人的台阶，适合在早班之前把耳朵和脑子晾一晾。</p>
+            <div class="card-foot">
+              <span>9 分钟阅读</span>
+              <button class="like-btn" type="button" data-likes="96">♡ <span class="num-like">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="市集 饮食">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=900&q=70" alt="中文第五区周末市集上的水果摊与手写中文价签" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="chip">市集</span>
+            <h3>周末市集的摊位图鉴与避坑清单</h3>
+            <p>哪些摊位值得排队，哪些只是拍照好看？我们按食材新鲜度、价格透明度和摊主交流意愿三个维度，梳理了中文第五区周末市集的常驻摊主。</p>
+            <div class="card-foot">
+              <span>14 分钟阅读</span>
+              <button class="like-btn" type="button" data-likes="211">♡ <span class="num-like">211</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="声音 漫步">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=70" alt="中文第五区傍晚的广场声景与远处灯光" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="chip">声音</span>
+            <h3>录下中文第五区的六个时段</h3>
+            <p>从清晨五点的扫帚声到夜里十一点的收摊声，我们用同一支麦克风在同一条街上记录了六个时段的声音层次，并附上听感说明。</p>
+            <div class="card-foot">
+              <span>8 分钟阅读</span>
+              <button class="like-btn" type="button" data-likes="74">♡ <span class="num-like">74</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="饮食 市集">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=70" alt="中文第五区街边小店的一碗热汤面与手写菜单" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="chip">饮食</span>
+            <h3>中文第五区十家小馆的稳定出品</h3>
+            <p>判断一家小馆是否可靠，看它是否在非高峰时段仍然保持水准。这批名单来自连续三个月的反复到访，标注了招牌与适合人数。</p>
+            <div class="card-foot">
+              <span>16 分钟阅读</span>
+              <button class="like-btn" type="button" data-likes="305">♡ <span class="num-like">305</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="亲子 阅读">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="中文第五区儿童活动区里孩子翻看中文绘本的场景" width="900" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="chip">亲子</span>
+            <h3>带孩子走中文第五区的半日安排</h3>
+            <p>上午的绘本角、午间的开放草地、傍晚的手工桌，这条路线把休息点与洗手间分布也考虑进去，适合三至八岁的孩子。</p>
+            <div class="card-foot">
+              <span>11 分钟阅读</span>
+              <button class="like-btn" type="button" data-likes="142">♡ <span class="num-like">142</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配中文第五区的内容，请更换关键词或点击“全部”查看完整列表。</div>
+    </div>
+  </section>
+
+  <section id="life">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=70" alt="中文第五区高处的城市天际线与密集街区俯视图" width="1000" height="800" loading="lazy">
+      </figure>
+      <div>
+        <span class="tag" style="color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.16em">生活指南</span>
+        <h2>在中文第五区安顿下来的三个前提</h2>
+        <p>中文第五区的便利不是均匀分布的。真正影响居住体验的，往往是通勤的换乘次数、菜场的营业时段和夜间可用的小路。我们把长期观察整理成三条可核验的前提，帮助新来者少走弯路。</p>
+        <ul class="check-list">
+          <li>把通勤拆成“步行—换乘—出站后步行”三段实测，别只看地图上的总分钟数。</li>
+          <li>确认常住菜场与晚市时间，中文第五区不同街区的收摊时间差异可达两小时。</li>
+          <li>在雨天与夜间各走一次回家路线，留意照明、坡度与过街等待时长。</li>
+          <li>提前加入一个本地小组，中文第五区的信息更多在熟人之间流动，而非公告栏。</li>
+          <li>记住两个可以应急的场所：一间延时营业的书店与一家凌晨仍开的小馆。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="metrics">
+    <div class="wrap">
+      <div class="metrics">
+        <div class="metrics-grid">
+          <div class="metric"><b>186</b><span>中文第五区专题条目</span></div>
+          <div class="metric"><b>42</b><span>经实地核验的路线</span></div>
+          <div class="metric"><b>1,240</b><span>社区成员长期参与</span></div>
+          <div class="metric"><b>周末</b><span>固定更新与线下碰面</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">热门议题</span>
+        <h2>中文第五区读者讨论最多的四个话题</h2>
+        <p>这些议题来自社区投票与留言统计。点击喜欢可以让它继续被看见，也可以直接跳到社区声音参与讨论。每个话题都保留了不同立场的意见。</p>
+      </div>
+      <div class="topic-list">
+        <article class="topic">
+          <span class="num">01</span>
+          <div>
+            <h3>中文第五区的老店该被保留，还是顺其自然？</h3>
+            <p>支持保留的一方看重手艺与记忆，主张顺其自然的一方担心过度保护会让街区失去活力。两种意见在留言区都有具体案例支撑。</p>
+          </div>
+          <button class="like-btn" type="button" data-likes="253">♡ <span class="num-like">253</span></button>
+        </article>
+        <article class="topic">
+          <span class="num">02</span>
+          <div>
+            <h3>公共阅读里的电子设备究竟算不算打扰？</h3>
+            <p>有人习惯用平板做笔记，也有人认为键盘声破坏了安静的默契。我们收集了不同阅读空间的约定，发现明示规则比临时提醒更有效。</p>
+          </div>
+          <button class="like-btn" type="button" data-likes="187">♡ <span class="num-like">187</span></button>
+        </article>
+        <article class="topic">
+          <span class="num">03</span>
+          <div>
+            <h3>中文第五区是否需要更多夜间步行空间？</h3>
+            <p>照明改造后，夜间外出的人确实变多。争论的焦点在于：是继续改造巷子，还是把资源投向更宽的人行街与过街设施。</p>
+          </div>
+          <button class="like-btn" type="button" data-likes="164">♡ <span class="num-like">164</span></button>
+        </article>
+        <article class="topic">
+          <span class="num">04</span>
+          <div>
+            <h3>方言表达如何进入中文第五区的公共书写？</h3>
+            <p>从路牌到店招，方言用词的出现频率正在上升。有人认为这是在地性的回归，也有人担心外地访客的阅读障碍，讨论仍在继续。</p>
+          </div>
+          <button class="like-btn" type="button" data-likes="139">♡ <span class="num-like">139</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2>关于中文第五区的八个高频问题</h2>
+        <p>以下问题来自访客留言与私信，答案会随实地情况更新。展开条目即可查看详情，若仍有疑问可通过页面底部的方式联系我们。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>中文第五区位于哪里，怎么去比较顺？</summary>
+          <p>中文第五区以几条相连的老街为核心，外围有多条公交与轨道线路交汇。建议把行程拆成两段：先到主入口附近的换乘点，再步行进入街区。周末上午人流相对平缓，傍晚则更有生活气息，可按时段选择。</p>
+        </details>
+        <details>
+          <summary>第一次来中文第五区，应该优先看哪些地方？</summary>
+          <p>如果只有半天，可以把重心放在阅读空间与一条晨间或傍晚的步行路线。若有一整天，建议上午看市场与街巷，午间在本地小馆用餐，下午进入专题展陈或活动室，傍晚再走一段水边步道。</p>
+        </details>
+        <details>
+          <summary>中文第五区的周末市集多久举办一次？</summary>
+          <p>市集通常在周末固定举办，遇节假日会调整时长。常驻摊主以本地食材、手作与旧物为主，部分摊位需要提前预约。具体安排以现场公告与社区群通知为准，出发前建议再确认一次。</p>
+        </details>
+        <details>
+          <summary>带小孩去中文第五区合适吗，有哪些注意点？</summary>
+          <p>适合，但路线需要挑选。亲子路线一般避开人流密集的主街，优先选择有休息座位、洗手间与开阔活动空间的区域。推车在部分窄巷通行不便，建议改用背带或选择路面平整的一侧行进。</p>
+        </details>
+        <details>
+          <summary>中文第五区的公共阅读空间对非本地居民开放吗？</summary>
+          <p>大多数空间对外开放，部分自习区需要登记或预约。各处的安静约定不同，有的明确禁止通话，有的只限制外放音量。入座前留意桌面提示或向工作人员确认，可以避免不必要的误会。</p>
+        </details>
+        <details>
+          <summary>如何向中文第五区提交自己的观察或写作？</summary>
+          <p>点击页面右上角的“投稿入口”即可提交。我们更看重可核验的现场细节与具体时间地点，而非泛泛而谈的印象。通过初审后会由编辑与你联系补充材料，署名方式可以由你决定。</p>
+        </details>
+        <details>
+          <summary>中文第五区的内容多久更新一次？</summary>
+          <p>专题条目按周更新，路线与小馆名单每月复核一次。遇到街区变化，如施工、歇业或临时调整，会在条目顶部标注更新日期，并在社区声音里同步说明。</p>
+        </details>
+        <details>
+          <summary>如何在页面上保存喜欢的内容？</summary>
+          <p>内容卡片与热门议题都提供喜欢按钮，点击后数字会即时变化并保留在本地。需要分享给朋友时，可使用页面底部的分享提示或复制当前链接，链接会指向对应板块。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">社区声音</span>
+        <h2>来自中文第五区常客的实际反馈</h2>
+        <p>这些留言来自社区成员的真实记录，已获授权展示。观点各有立场，我们尽量保留原意，也欢迎你在下方展开更多讨论。</p>
+      </div>
+      <div class="community">
+        <div class="comment-item">
+          <div class="who">林岚<span>居住第六年</span></div>
+          <p>照明改造之后，我晚上带孩子散步的次数明显多了。以前那条巷子太暗，现在路面和墙角都看得清，孩子也愿意自己走。</p>
+        </div>
+        <div class="comment-item">
+          <div class="who">周允<span>周末访客</span></div>
+          <p>按晨间路线走了一遍，四十分钟刚好，早餐点确实值得停。唯一建议是周末九点后人会变多，想安静就再早一点。</p>
+        </div>
+        <div class="comment-item hidden more-comment">
+          <div class="who">何知远<span>书店志愿者</span></div>
+          <p>延长营业的这些晚上，来的人多半不买书，但会坐下来写点东西。对我来说，书店的意义本来就不只在成交。</p>
+        </div>
+        <div class="comment-item hidden more-comment">
+          <div class="who">苏棠<span>亲子小组</span></div>
+          <p>亲子路线里标注洗手间这一点非常实用。带小孩出门，最怕临时找不到地方，按图走确实省了不少时间。</p>
+        </div>
+      </div>
+      <div style="margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem">
+        <button class="btn btn-primary" type="button" id="moreComments">展开更多留言</button>
+        <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" type="button" id="reportBtn">反馈问题</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>中文第五区</h4>
+        <p>中文第五区是一个以长期观察为基础的本地内容平台，记录街巷、阅读、市集与公共生活的日常变化。我们希望这些条目能被反复查阅，而不是被一次刷过。</p>
+        <div class="share-row">
+          <button type="button" data-share="微信">分享到微信</button>
+          <button type="button" data-share="微博">分享到微博</button>
+          <button type="button" data-share="豆瓣">分享到豆瓣</button>
+        </div>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#insight">区域观察</a></li>
+          <li><a href="#library">内容精选</a></li>
+          <li><a href="#life">生活指南</a></li>
+          <li><a href="#topics">热门议题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用信息</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#community">社区声音</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#" id="footerSubmit">内容投稿</a></li>
+          <li><a href="#community">留言讨论</a></li>
+          <li><a href="#library">检索条目</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中文第五区 · 保留所有权利</span>
+      <span>页面内容按周更新，最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" type="button" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭窗口">×</button>
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var qs = function(s, el){ return (el || document).querySelector(s); };
+  var qsa = function(s, el){ return Array.prototype.slice.call((el || document).querySelectorAll(s)); };
+
+  /* Toast */
+  var toastEl = qs('#toast'), toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = qs('#navToggle'), navList = qs('#navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ▾';
+  });
+  qsa('#navList a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ▾';
+    });
+  });
+
+  /* Modal */
+  var mask = qs('#modalMask'), modalTitle = qs('#modalTitle'), modalContent = qs('#modalContent');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalContent.innerHTML = html;
+    mask.classList.add('show');
+    var f = modalContent.querySelector('input,textarea,select,button');
+    if(f){ f.focus(); }
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  qs('#modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')){ closeModal(); } });
+
+  /* Submit entry */
+  function submitForm(){
+    openModal('投稿入口', 
+      '<p>欢迎把你在中文第五区的观察发给我们。请尽量写明时间、地点与具体细节，便于编辑核验。</p>' +
+      '<form class="form-row" id="submitForm">' +
+      '<label for="sfTitle">条目标题</label>' +
+      '<input id="sfTitle" name="title" type="text" placeholder="例如：某条巷子的照明变化记录" required>' +
+      '<label for="sfCat">内容类型</label>' +
+      '<select id="sfCat" name="cat"><option>街巷观察</option><option>阅读空间</option><option>市集与摊位</option><option>声音记录</option><option>亲子路线</option></select>' +
+      '<label for="sfBody">正文概要</label>' +
+      '<textarea id="sfBody" name="body" rows="4" placeholder="写下你看到的具体细节" required></textarea>' +
+      '<button class="btn btn-primary" type="submit" style="margin-top:.3rem">提交投稿</button>' +
+      '</form>');
+    var form = qs('#submitForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      toast('投稿已提交，编辑会在三个工作日内联系你');
+    });
+  }
+  qs('#openSubmit').addEventListener('click', submitForm);
+  qs('#footerSubmit').addEventListener('click', function(e){ e.preventDefault(); submitForm(); });
+
+  /* Report */
+  qs('#reportBtn').addEventListener('click', function(){
+    openModal('反馈问题',
+      '<p>如果发现页面信息与实地情况不符，请告诉我们，我们会安排复核。</p>' +
+      '<form class="form-row" id="reportForm">' +
+      '<label for="rpType">问题类型</label>' +
+      '<select id="rpType"><option>信息过时</option><option>地点或路线有误</option><option>图片与内容不符</option><option>其他</option></select>' +
+      '<label for="rpText">补充说明</label>' +
+      '<textarea id="rpText" rows="3" placeholder="请描述你遇到的问题"></textarea>' +
+      '<button class="btn btn-primary" type="submit" style="margin-top:.3rem">发送反馈</button>' +
+      '</form>');
+    qs('#reportForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      toast('反馈已收到，感谢你帮助中文第五区保持准确');
+    });
+  });
+
+  /* Copy link */
+  qs('#copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); toast('链接已复制到剪贴板'); } catch(err){ toast('复制失败，请手动复制'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* Share buttons */
+  qsa('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('已生成分享提示：将本页发送给好友，一起看看中文第五区');
+    });
+  });
+
+  /* Likes */
+  qsa('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.contains('liked');
+      if(liked){
+        n -= 1; btn.classList.remove('liked'); btn.firstChild.textContent = '♡ ';
+      } else {
+        n += 1; btn.classList.add('liked'); btn.firstChild.textContent = '♥ ';
+      }
+      btn.setAttribute('data-likes', String(n));
+      btn.querySelector('.num-like').textContent = n;
+      btn.classList.remove('pop');
+      void btn.offsetWidth;
+      btn.classList.add('pop');
+    });
+  });
+
+  /* Filters + search on library */
+  var filterBtns = qsa('.filter-btn');
+  var cards = qsa('#libGrid .card');
+  var libSearch = qs('#libSearch');
+  var libCount = qs('#libCount');
+  var noResult = qs('#noResult');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var term = (libSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var okTerm = !term || text.indexOf(term) > -1;
+      var show = okTag && okTerm;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    libCount.textContent = '当前显示 ' + visible + ' 条内容' + (currentFilter === 'all' ? '' : '，标签：' + currentFilter) + (term ? '，关键词：' + libSearch.value.trim() : '');
+    noResult.classList.toggle('show', visible === 0);
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  libSearch.addEventListener('input', applyFilters);
+  qs('#libReset').addEventListener('click', function(){
+    libSearch.value = '';
+    currentFilter = 'all';
+    filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+    applyFilters();
+  });
+  applyFilters();
+
+  /* Hero search -> library */
+  var heroForm = qs('#heroSearchForm'), heroInput = qs('#heroSearch'), hint = qs('#searchHint');
+  heroForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = heroInput.value.trim();
+    if(!v){ hint.textContent = '请输入关键词后再搜索，例如：阅读、市集、漫步。'; return; }
+    libSearch.value = v;
+    currentFilter = 'all';
+    filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+    applyFilters();
+    hint.textContent = '已按“' + v + '”筛选内容精选，可继续输入调整。';
+    var target = qs('#library');
+    if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+  });
+
+  /* More comments */
+  var moreBtn = qs('#moreComments');
+  moreBtn.addEventListener('click', function(){
+    var hidden = qsa('.more-comment');
+    var isHidden = hidden.length && hidden[0].classList.contains('hidden');
+    hidden.forEach(function(el){ el.classList.toggle('hidden'); });
+    moreBtn.textContent = isHidden ? '收起留言' : '展开更多留言';
+  });
+
+  /* Back to top */
+  var backTop = qs('#backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Active nav on scroll */
+  var sections = qsa('main section[id]');
+  var navLinks = qsa('#navList a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
